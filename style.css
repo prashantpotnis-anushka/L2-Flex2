@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    text-align: center;
+    color: #ffffff;
+     font-family: "Delius", cursive;
+    background: #000;
+}
+
+.column{
+max-width: 25%;
+flex: 25%;
+padding:0 4px;
+}
+
+.column img{
+    margin-top: 8px;
+    width: 100%;
+}
+
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width: 800px){
+    .column{
+        max-width: 50%;
+        flex: 50%;
+    }
+}
+
+@media screen and (max-width: 600px){
+    .column{
+        max-width: 100%;
+        flex: 100%;
+    }
+}
+
+img{
+    filter: grayscale(90%);
+    -webkit-filter: grayscale(90%);
+}
+
+img:hover{
+    filter: grayscale(0%);
+    -webkit-filter: grayscale(0%);
+}
